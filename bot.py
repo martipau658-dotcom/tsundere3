@@ -77,6 +77,7 @@ async def generar_respuesta_tsundere(canal_id: int, autor: str, texto_usuario: s
     )
 
     respuesta = (response.text or "Hmph... no sé qué decirte hoy.").strip()
+    respuesta = respuesta.replace("Ellipsis", "").strip()
     historial_canales[canal_id].append(f"Bot: {respuesta}")
     return respuesta
 
