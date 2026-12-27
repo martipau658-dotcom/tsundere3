@@ -101,6 +101,9 @@ async def on_message(message: discord.Message):
 
     if not (fue_mencionado or es_canal_especial):
         return
+        if es_canal_especial and not fue_mencionado:
+        if random.random() > 0.20:
+            return
 
     contenido_limpio = message.content
     if bot.user is not None:
