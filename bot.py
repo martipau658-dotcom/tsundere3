@@ -109,7 +109,12 @@ async def on_message(message: discord.Message):
             .replace(f"<@!{bot.user.id}>", "")
             .strip()
         )
+    if message.stickers:
+        nombres = ", ".join(s.name for s in message.stickers)
+        contenido_limpio = (contenido_limpio + f" [mandó un sticker: {nombres}]").strip()
 
+    if message.attachments:
+        contenido_limpio = (contenido_limpio + " [mandó una imagen o archivo]").strip()
     if not contenido_limpio:
         contenido_limpio = "(te mencionó sin escribir nada)"
 
