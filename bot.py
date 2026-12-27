@@ -103,15 +103,6 @@ async def on_message(message: discord.Message):
         return
     
     contenido_limpio = message.content
-        if message.stickers:
-        nombres = ", ".join(s.name for s in message.stickers)
-        contenido = (contenido + f" [mandó un sticker: {nombres}]").strip()
-
-    if message.attachments:
-        contenido = (contenido + " [mandó una imagen o archivo]").strip()
-
-    if not contenido:
-        contenido = "[no escribió nada]"
     if bot.user is not None:
         contenido_limpio = (
             contenido_limpio.replace(f"<@{bot.user.id}>", "")
