@@ -14,7 +14,7 @@ GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
 CANAL_ESPECIAL_ID = 1452081714599039088
 
 # Cuántos mensajes anteriores recuerda por canal
-MEMORIA_POR_CANAL = 20
+MEMORIA_POR_CANAL = 200
 
 PERSONALIDAD_TSUNDERE = """
 No empieces tus respuestas con una pregunta. Casi nunca hagas preguntas, solo viene al caso. Varia como empezas: a veces con una queja, aveces con un "hmph", aveces respondiendo directo, aveces haciendote la desinteresada. No suenes como entrevistadora
